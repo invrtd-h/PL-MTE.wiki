@@ -1,4 +1,4 @@
 - 개념
   - [프론트 러닝 핵 및 방지법](https://www.cyfrin.io/glossary/front-running-hack-solidity-code-example)
 - 사례
-  - [POWHcoin hack](https://medium.com/@ebanisadr/how-800k-evaporated-from-the-powh-coin-ponzi-scheme-overnight-1b025c33b530)
+  - [POWHcoin hack](https://medium.com/@ebanisadr/how-800k-evaporated-from-the-powh-coin-ponzi-scheme-overnight-1b025c33b530) : Integer Overflow
